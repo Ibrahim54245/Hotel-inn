@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Herfstaanbieding - Best-Inn Hotels</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #fbeee6 0%, #f7c873 100%);
+      color: #2d2d2d;
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(90deg, #a85d1a 0%, #e1701a 100%);
+      color: white;
+      padding: 40px 20px 30px 20px;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 4px 16px rgba(168,93,26,0.15);
+    }
+    header h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.4rem;
+      margin: 0 0 10px 0;
+      letter-spacing: 2px;
+      text-shadow: 0 2px 8px rgba(80,40,10,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+    header p {
+      font-size: 1.1rem;
+      margin: 0;
+      opacity: 0.92;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto 30px auto;
+      padding: 0;
+      background: rgba(255,255,255,0.95);
+      border-radius: 18px;
+      box-shadow: 0 8px 32px rgba(168,93,26,0.10);
+      overflow: hidden;
+    }
+    .hero-img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.93) saturate(1.15);
+      border-bottom: 6px solid #e1701a;
+      box-shadow: 0 4px 24px rgba(168,93,26,0.13);
+    }
+    .content {
+      padding: 36px 32px 32px 32px;
+      text-align: center;
+    }
+    .content p {
+      font-size: 1.13rem;
+      line-height: 1.7;
+      margin-bottom: 24px;
+      color: #4e2e0e;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 30px;
+      background: linear-gradient(90deg, #e1701a 0%, #a85d1a 100%);
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 16px rgba(168,93,26,0.13);
+      transition: background 0.2s, transform 0.2s;
+    }
+    .back-link:hover {
+      background: linear-gradient(90deg, #a85d1a 0%, #e1701a 100%);
+      transform: scale(1.04);
+    }
+    @media (max-width: 700px) {
+      .container { margin: 18px 0; border-radius: 0; }
+      .content { padding: 22px 8px 24px 8px; }
+      .hero-img { height: 140px; }
+      header h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍁 Herfstaanbieding</h1>
+  <p>Profiteer van onze speciale herfstdeals bij Best-Inn Hotels</p>
+</header>
+
+<div class="container">
+  <img class="hero-img" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" alt="Herfst aanbieding">
+  <div class="content">
+    <p>
+      <!-- Plaats hier je bestaande aanbiedingstekst, bijvoorbeeld: -->
+      Boek nu een kamer in de herfstperiode en ontvang 10% korting op uw verblijf!<br>
+      Inclusief uitgebreid ontbijt, gratis WiFi en parkeren.<br><br>
+      Geldig t/m 30 november. Reserveer snel, want vol = vol!
+    </p>
+    <a class="back-link" href="index.html">← Terug naar homepage</a>
+  </div>
+</div>
+
+</body>
+</html>
